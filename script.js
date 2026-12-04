@@ -347,6 +347,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/ZWSAGXV8EL'
         body: JSON.stringify(payload)
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      try { if (typeof ym === 'function') ym(114876379, 'reachGoal', 'lead'); } catch (_) {}
       btn.textContent = 'Заявка отправлена';
       if (status) status.textContent = 'Спасибо! Я свяжусь с вами и согласую время сессии.';
       form.reset();
